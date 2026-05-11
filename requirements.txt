@@ -1,0 +1,11 @@
+# Attendance Management System - Requirements
+# Python 3.8+  (standard library only for core functionality)
+# Install with: pip install -r requirements.txt
+
+# Optional – charts in Reports tab
+matplotlib>=3.5.0
+
+# Optional – graphical date picker in Mark Attendance
+tkcalendar>=1.6.1
+
+# Note: tkinter and sqlite3 are bundled with Python (no install needed)
